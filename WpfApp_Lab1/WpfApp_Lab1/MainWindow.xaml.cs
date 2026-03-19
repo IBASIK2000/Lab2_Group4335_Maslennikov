@@ -15,14 +15,18 @@ using System.Windows.Shapes;
 
 namespace WpfApp_Lab1
 {
-    /// <summary>
-    /// Логика взаимодействия для MainWindow.xaml
-    /// </summary>
     public partial class MainWindow : Window
     {
         public MainWindow()
         {
             InitializeComponent();
+        }
+
+        // Обработчик кнопки открытия второго окна
+        private void OpenSecondWindow_Click(object sender, RoutedEventArgs e)
+        {
+            SecondWindow secondWindow = new SecondWindow();
+            secondWindow.Show();
         }
     }
 }

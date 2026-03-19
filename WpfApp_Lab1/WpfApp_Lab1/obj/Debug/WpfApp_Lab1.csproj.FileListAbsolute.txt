@@ -1,0 +1,17 @@
+C:\Users\ibass\Lab2_Group4335_Maslennikov\WpfApp_Lab1\WpfApp_Lab1\bin\Debug\WpfApp_Lab1.exe.config
+C:\Users\ibass\Lab2_Group4335_Maslennikov\WpfApp_Lab1\WpfApp_Lab1\bin\Debug\WpfApp_Lab1.exe
+C:\Users\ibass\Lab2_Group4335_Maslennikov\WpfApp_Lab1\WpfApp_Lab1\bin\Debug\WpfApp_Lab1.pdb
+C:\Users\ibass\Lab2_Group4335_Maslennikov\WpfApp_Lab1\WpfApp_Lab1\obj\Debug\WpfApp_Lab1.csproj.AssemblyReference.cache
+C:\Users\ibass\Lab2_Group4335_Maslennikov\WpfApp_Lab1\WpfApp_Lab1\obj\Debug\SecondWindow.baml
+C:\Users\ibass\Lab2_Group4335_Maslennikov\WpfApp_Lab1\WpfApp_Lab1\obj\Debug\MainWindow.g.cs
+C:\Users\ibass\Lab2_Group4335_Maslennikov\WpfApp_Lab1\WpfApp_Lab1\obj\Debug\SecondWindow.g.cs
+C:\Users\ibass\Lab2_Group4335_Maslennikov\WpfApp_Lab1\WpfApp_Lab1\obj\Debug\App.g.cs
+C:\Users\ibass\Lab2_Group4335_Maslennikov\WpfApp_Lab1\WpfApp_Lab1\obj\Debug\WpfApp_Lab1_MarkupCompile.cache
+C:\Users\ibass\Lab2_Group4335_Maslennikov\WpfApp_Lab1\WpfApp_Lab1\obj\Debug\WpfApp_Lab1_MarkupCompile.lref
+C:\Users\ibass\Lab2_Group4335_Maslennikov\WpfApp_Lab1\WpfApp_Lab1\obj\Debug\MainWindow.baml
+C:\Users\ibass\Lab2_Group4335_Maslennikov\WpfApp_Lab1\WpfApp_Lab1\obj\Debug\WpfApp_Lab1.g.resources
+C:\Users\ibass\Lab2_Group4335_Maslennikov\WpfApp_Lab1\WpfApp_Lab1\obj\Debug\WpfApp_Lab1.Properties.Resources.resources
+C:\Users\ibass\Lab2_Group4335_Maslennikov\WpfApp_Lab1\WpfApp_Lab1\obj\Debug\WpfApp_Lab1.csproj.GenerateResource.cache
+C:\Users\ibass\Lab2_Group4335_Maslennikov\WpfApp_Lab1\WpfApp_Lab1\obj\Debug\WpfApp_Lab1.csproj.CoreCompileInputs.cache
+C:\Users\ibass\Lab2_Group4335_Maslennikov\WpfApp_Lab1\WpfApp_Lab1\obj\Debug\WpfApp_Lab1.exe
+C:\Users\ibass\Lab2_Group4335_Maslennikov\WpfApp_Lab1\WpfApp_Lab1\obj\Debug\WpfApp_Lab1.pdb
