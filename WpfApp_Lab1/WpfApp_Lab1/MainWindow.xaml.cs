@@ -22,11 +22,16 @@ namespace WpfApp_Lab1
             InitializeComponent();
         }
 
-        // Обработчик кнопки открытия второго окна
         private void OpenSecondWindow_Click(object sender, RoutedEventArgs e)
         {
             SecondWindow secondWindow = new SecondWindow();
             secondWindow.Show();
+        }
+
+        // Новый обработчик для кнопки "Показать текст"
+        private void ShowText_Click(object sender, RoutedEventArgs e)
+        {
+            OutputTextBlock.Text = "Вы ввели: " + InputTextBox.Text;
         }
     }
 }
